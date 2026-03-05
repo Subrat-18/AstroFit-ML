@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Elite Astronaut",
+    "medical_data": {
+      "resting_heart_rate": 62,
+      "blood_pressure_sys": 115,
+      "blood_pressure_dia": 75,
+      "vo2_max": 58,
+      "body_fat_percent": 12,
+      "bone_density": 1.4,
+      "hemoglobin": 15.2,
+      "vitamin_d": 42,
+      "cholesterol": 165,
+      "fasting_glucose": 85,
+      "ecg_normal": 1
+    }
+  },
+  {
+    "name": "Moderate Candidate",
+    "medical_data": {
+      "resting_heart_rate": 78,
+      "blood_pressure_sys": 128,
+      "blood_pressure_dia": 82,
+      "vo2_max": 42,
+      "body_fat_percent": 18,
+      "bone_density": 1.1,
+      "hemoglobin": 13.8,
+      "vitamin_d": 25,
+      "cholesterol": 195,
+      "fasting_glucose": 95,
+      "ecg_normal": 1
+    }
+  },
+  {
+    "name": "At-Risk Candidate",
+    "medical_data": {
+      "resting_heart_rate": 88,
+      "blood_pressure_sys": 142,
+      "blood_pressure_dia": 92,
+      "vo2_max": 32,
+      "body_fat_percent": 28,
+      "bone_density": 0.92,
+      "hemoglobin": 11.5,
+      "vitamin_d": 15,
+      "cholesterol": 235,
+      "fasting_glucose": 118,
+      "ecg_normal": 1
+    }
+  }
+]
